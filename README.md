@@ -1,4 +1,5 @@
 g = 9.81
+
 ell = 1
 
 theta0=np.deg2rad(30)
